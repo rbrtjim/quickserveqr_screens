@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem \"c:\\\\Users\\\\Jim\\\\source\\\\repos\\\\quickserveqr_screens\" -Recurse)",
+      "Bash(ls -la \"/mnt/c/Users/Jim/source/repos/quickserveqr_screens/\")",
+      "Read(//mnt/c/Users/Jim/source/repos/**)"
+    ]
+  }
+}
